@@ -8,7 +8,7 @@
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
-      background: #0f0f11;
+      background: #0d0d11;
       color: #f5f5f5;
       min-height: 100vh;
       display: flex;
@@ -19,22 +19,36 @@
     .card {
       width: 100%;
       max-width: 420px;
-      background: #18181c;
-      border: 1px solid #2b2b32;
-      border-radius: 20px;
-      padding: 28px 20px;
+      background: #15151a;
+      border: 1px solid #282830;
+      border-radius: 24px;
+      padding: 32px 20px;
       text-align: center;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+    .logo-container {
+      margin-bottom: 16px;
+    }
+    .logo-img {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #d4af37;
+      background: #111;
+      padding: 4px;
     }
     h1 {
       font-size: 24px;
-      letter-spacing: 1px;
+      letter-spacing: 1.5px;
       color: #d4af37;
-      margin-bottom: 6px;
+      margin-bottom: 4px;
+      font-weight: 700;
     }
     p {
       font-size: 14px;
-      color: #b8b8c2;
-      margin-bottom: 22px;
+      color: #a0a0ab;
+      margin-bottom: 26px;
     }
     .links {
       display: flex;
@@ -42,27 +56,43 @@
       gap: 12px;
     }
     a.btn {
-      display: block;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       text-decoration: none;
-      background: #232329;
+      background: #202026;
       color: #ffffff;
-      border: 1px solid #35353f;
-      border-radius: 12px;
+      border: 1px solid #32323d;
+      border-radius: 14px;
       padding: 14px 16px;
       font-size: 15px;
       font-weight: 600;
+      transition: all 0.2s ease;
+    }
+    a.btn:hover {
+      background: #2a2a33;
+      border-color: #d4af37;
     }
     a.btn.primary {
-      background: #d4af37;
-      color: #111111;
-      border-color: #d4af37;
+      background: linear-gradient(135deg, #d4af37, #b89326);
+      color: #0d0d11;
+      border: none;
+    }
+    a.btn.primary:hover {
+      background: linear-gradient(135deg, #e5c14d, #cfa730);
+      transform: translateY(-1px);
     }
   </style>
 </head>
 <body>
   <main class="card">
+    <div class="logo-container">
+      <!-- لۆگۆکە لێرە دەبێت؛ ئەگەر ناوی فایلی لۆگۆکەت logo.png بێت -->
+      <img class="logo-img" src="logo.png" onerror="this.src='https://placehold.co/120x120/15151a/d4af37?text=RE-BORN'" alt="RE-BORN Logo">
+    </div>
     <h1>RE-BORN</h1>
     <p>Re'born Hair Solutions Iraq</p>
+    
     <div class="links">
       <a class="btn primary" href="https://wa.me/9647756242453" target="_blank" rel="noopener">WhatsApp</a>
       <a class="btn" href="https://t.me/+9647756242453" target="_blank" rel="noopener">Telegram</a>
