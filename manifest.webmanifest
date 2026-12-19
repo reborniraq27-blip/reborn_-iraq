@@ -1,0 +1,30 @@
+{
+ "name": "re’born Iraq",
+ "short_name": "re’born",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "lang": "ckb",
+ "dir": "rtl",
+ "background_color": "#14100e",
+ "theme_color": "#14100e",
+ "icons": [
+  {
+   "src": "p/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "p/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "p/icon-mask.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
