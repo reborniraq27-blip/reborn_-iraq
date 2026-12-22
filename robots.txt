@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://reborniraq27-blip.github.io/reborn_-iraq/sitemap.xml
